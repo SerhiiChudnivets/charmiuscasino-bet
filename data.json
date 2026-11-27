@@ -76,14 +76,14 @@
   "home_name": "Charmius Casino",
   "subdomains": null,
   "accent_color": "#d4af37",
-  "main_background": "#04060a",
-  "secondary_background": "#000000",
-  "button_background": "#88edff",
-  "button_text_color": "#0d1719",
+  "main_background": "#020021",
+  "secondary_background": "#030690",
+  "button_background": "#ff4fed",
+  "button_text_color": "#020021",
   "text_color": "#FFFFFF",
   "color_highlight_text": "#FFFFFF",
-  "color_main_btn_text": "#0d1719",
-  "cta_background": "#88edff",
+  "color_main_btn_text": "#020021",
+  "cta_background": "#ff4fed",
   "logo": {
     "url": "/uploads/N-harmius-logo.webp"
   },
@@ -120,7 +120,7 @@
     },
     {
       "link": "/play/",
-      "label": "Mobile",
+      "label": "App",
       "submenu": [],
       "openInNewTab": false
     }
@@ -248,8 +248,8 @@
     }
   ],
   "url": "charmiuscasino.bet",
-  "_generated_at": "2026-11-27T14:00:32.669Z",
+  "_generated_at": "2026-11-27T14:52:23.107Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-27T14:00:38.503Z",
-  "_deploy_trigger": "fy78fb"
+  "_last_deploy": "2026-11-27T14:52:23.829Z",
+  "_deploy_trigger": "ly4xl"
 }
