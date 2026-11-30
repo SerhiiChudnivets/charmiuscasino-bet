@@ -1,7 +1,7 @@
 {
   "name": "charmiuscasino.bet",
   "site_name": "Charmius Casino: Online Slots & Bonus up to 2,000 AUD",
-  "html_head": "<link rel=\"canonical\" href=\"https://ragnabet-casino.com/en-gb/\">\n<link rel=\"alternate\" href=\"https://ragnabet-casino.com/\" hreflang=\"en\">\n<link rel=\"alternate\" href=\"https://ragnabet-casino.com/en-gb/\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://ragnabet-casino.com/\" hreflang=\"x-default\">\n<meta property=\"og:locale\" content=\"en_GB\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"RagnaBet Casino | Login & Bonus up to 100% + £850\">\n<meta property=\"og:description\" content=\"Explore our complete guide to RagnaBet Casino UK. Discover our premium live dealer tables, top slots, seamless RagnaBet Casino Login, exclusive bonuses, and secure banking options in £.\">\n<meta property=\"og:url\" content=\"https://ragnabet-casino.com/en-gb/\">\n<meta property=\"og:site_name\" content= \"RagnaBet Casino\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"RagnaBet Casino | Login & Bonus up to 100% + £850\">\n<meta name=\"twitter:description\" content=\"Explore our complete guide to RagnaBet Casino UK. Discover our premium live dealer tables, top slots, seamless RagnaBet Casino Login, exclusive bonuses, and secure banking options in £.\">",
+  "html_head": "<link rel=\"canonical\" href=\"https://charmiuscasino.bet/\">",
   "template": "tupchiy",
   "language_code": "en",
   "allow_indexing": false,
@@ -60,7 +60,7 @@
   "redirect_site": null,
   "hero_title": "Charmius Casino",
   "hero_subtitle": "Play in AUD",
-  "hero_badge": "RagnaBet — Play Slots Online",
+  "hero_badge": "Charmius — Play Slots Online",
   "cta_text": "Play",
   "tagline": "Get 100% up to 1,000 AUD + 100 Free Spins",
   "features_list": null,
@@ -108,7 +108,7 @@
     },
     {
       "link": "/play/",
-      "label": "Slots",
+      "label": "Games",
       "submenu": [],
       "openInNewTab": false
     },
@@ -248,8 +248,8 @@
     }
   ],
   "url": "charmiuscasino.bet",
-  "_generated_at": "2026-11-30T10:22:38.476Z",
+  "_generated_at": "2026-11-30T10:35:03.816Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-30T10:22:39.098Z",
-  "_deploy_trigger": "zj7wg2"
+  "_last_deploy": "2026-11-30T10:35:04.501Z",
+  "_deploy_trigger": "856ffd"
 }
