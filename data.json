@@ -1,10 +1,10 @@
 {
   "name": "charmiuscasino.bet",
   "site_name": "Charmius Casino: Online Slots & Bonus up to 2,000 AUD",
-  "html_head": "<link rel=\"canonical\" href=\"https://charmiuscasino.bet/\">",
+  "html_head": "<meta name=\"google-site-verification\" content=\"847a11ct8D6ajgrUKkCcZgiYtQ4wIYChfI523wltVao\" />\n<link rel=\"canonical\" href=\"https://charmiuscasino.bet/\">",
   "template": "tupchiy",
   "language_code": "en-AU",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": false,
@@ -248,8 +248,8 @@
     }
   ],
   "url": "charmiuscasino.bet",
-  "_generated_at": "2026-12-01T11:57:35.853Z",
+  "_generated_at": "2026-12-02T13:41:51.421Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-01T11:57:36.582Z",
-  "_deploy_trigger": "qwiqd"
+  "_last_deploy": "2026-12-02T13:41:52.147Z",
+  "_deploy_trigger": "518hjf"
 }
